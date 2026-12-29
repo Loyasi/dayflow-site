@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 800" preserveAspectRatio="none">
+<defs>
+<linearGradient id="fog" x2="0" y2="1"><stop stop-color="#ffdd7a"/><stop offset="1" stop-color="#fff6d0"/></linearGradient>
+<linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffc248"/><stop offset="1" stop-color="#ffeb9f"/></linearGradient>
+<path id="tree" d="M0 0l-4 16 2-1-6 14 4-2-8 17 6-3-10 18 8-3-12 20 18-5v12h5V71l16 4-10-18 7 3-10-20 6 4-8-17 4 2-6-14 3 2Z"/>
+<g id="forest"><use xlink:href="#tree" transform="translate(1 26) scale(.8)"/><use xlink:href="#tree" transform="translate(18 5) scale(.9 1.15)"/><use xlink:href="#tree" transform="translate(36 22) scale(.75)"/><use xlink:href="#tree" transform="translate(51 0) scale(.9 1.3)"/><use xlink:href="#tree" transform="translate(69 31) scale(.7)"/></g>
+</defs>
+<circle cx="1224" cy="225" r="66" fill="#ffca47"/>
+<path d="M1070 248q49-3 69-9t41 0l36 5 89 5ZM1207 273l105-9 69 9ZM125 207l76-9 21 4 99 6Z" fill="#fffdf4"/>
+<g stroke="#94612e" stroke-width="2.6" stroke-linecap="round" fill="none"><path d="M231 212q11-3 18 7 2-12 15-15m29-29q8-3 13 5 3-9 13-10m-45 65q7-2 12 5 1-8 9-10"/></g>
+<path fill="url(#fog)" d="M0 250l58 12 50 29 42-5 72 25 62 5 86 41 60-2 310 97 261-89 113-38 55-8 76-25 39-19 65-4 91-43v352H0Z"/>
+<path fill="#ffe49a" d="M0 291q63 12 136 54t137 17l98 36 328 64 394-34 127-51 52-41 40-7 128-66v323H0Z"/>
+<path fill="url(#gold)" d="M0 343l67 36 55 9 76 34 100 16 94 55h604l158-50 84-15 74-48 42-6 86-52v338H0Z"/>
+<path fill="#fff1bc" d="M0 481h1440v319H0Z"/>
+<path fill="#eeb34d" d="M0 410q97 22 196 76l64 16-260 21Zm1440-23q-132 80-221 96l-70 18 291 24Z"/>
+<g fill="#eeb34d"><use xlink:href="#forest" transform="translate(0 359) scale(.8)"/><use xlink:href="#forest" transform="translate(52 396) scale(.64)"/><use xlink:href="#forest" transform="translate(1304 408) scale(.6)"/><use xlink:href="#forest" transform="translate(1350 353) scale(.95)"/></g>
+<g stroke="#fffdf1" stroke-width="4" stroke-linecap="round"><path d="M35 536h95m-30 17h63m1154-20h75m-120 16h98m-33 20h75M30 588h166"/></g>
+<g fill="#c88531"><path d="M0 480l66 34 96 70 68 18L0 652Zm1440-6-55 37-69 61-118 40 242 75Z"/><use xlink:href="#forest" transform="translate(0 397) scale(1.47)"/><use xlink:href="#forest" transform="translate(90 503) scale(.88)"/><use xlink:href="#forest" transform="translate(1365 370) scale(1.64)"/><use xlink:href="#forest" transform="translate(1315 473) scale(.99)"/></g>
+</svg>

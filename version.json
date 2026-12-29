@@ -1,0 +1,7 @@
+{
+  "version": "1.2.4",
+  "platform": "win-x64",
+  "installer": "downloads/Dayflow-1.2.4-win-x64-Setup.exe",
+  "sha256": "14B3CB530D47B5852A5E05BAA2E5850BA8EBAABA708449BA2F3AA33EDB665345",
+  "changelog": "index.html#updates"
+}
