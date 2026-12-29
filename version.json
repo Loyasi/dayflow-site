@@ -1,7 +1,11 @@
 {
-  "version": "1.2.4",
+  "version": "1.2.5",
   "platform": "win-x64",
-  "installer": "downloads/Dayflow-1.2.4-win-x64-Setup.exe",
-  "sha256": "14B3CB530D47B5852A5E05BAA2E5850BA8EBAABA708449BA2F3AA33EDB665345",
-  "changelog": "index.html#updates"
+  "installer": "downloads/Dayflow-1.2.5-win-x64-Setup.exe",
+  "sha256": "38E2CD94245627D6BD93B3778C77F26CBDB15BE92A366AD5104051B9C828C3DF",
+  "portable": "downloads/Dayflow-1.2.5-win-x64-Portable.zip",
+  "portableSha256": "76BEF6BE11C8385B3EADEA980766E0DC895D3953B0E5C6AC0EBBA0385BFD7661",
+  "changelog": "index.html#updates",
+  "notes": "新增关于日序和自动检查更新。支持手动检查、跳过版本、稍后提醒和下载进度。升级前会验证文件并备份日程，便携版请按提示解压覆盖。",
+  "signature": "UGw1ZVLBuKtVVvWUO2WwJdjeSBdoI3yx1yiVRn7cXiA0Z33ipC7cjhSqLIbMtaPSoVBXVwXCNg4hfGZmk0JLS9pw7F722npu2b8GrmYaulNp3T+b/myiVU2se+7zaLwTpG9ClEC5FtXbOnEdVV7hMm6JVDzLDaXfqs90U3Cgr/uo5Dn3cCNGUymxOxPyoK4eb3tks96aRfYIkII5g8sZ7CUKWow4OTt/GS6YC6Xe0NuCO20mTVaSzT9fdKTuz1e1sVZh6rEKPSC2irUEzPryfQkDNyhScYr7AC/1HdD+TNcTrowo84Sbh4sW/0jPDe5D1hZL5L9sHyFOjDJJi7BEIFBQgc7oXeY8c1hP8mrdVWCuKyLJghsKPA48kdc6QGZ+dfLsxpF1d6EKWXtP+mz6PHFWMHoHXGJVpvJapqHzBa2Y/6nxtu//zH6ZUMbG+fzKiQW9BTtxf4doVqMZfAuXwO5JaJ3DJhPYQFhAxCsmFTXkZo/YLmk9Ol0mTYSw5urU"
 }
